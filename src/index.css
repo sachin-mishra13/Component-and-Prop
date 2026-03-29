@@ -1,0 +1,95 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,html{
+  
+   background-color: #2e2c2c;
+  color: #fff;
+  font-family: 'google sans',sans-serif;
+}
+
+.app{
+  display: flex;
+  
+ flex-wrap: wrap;
+ 
+  flex-wrap: wrap;
+  height: 100vh;
+}
+
+.card{
+  height: 24rem;
+  width: 18rem;
+ background-color: #000;
+  border-radius: 30px;
+  margin: 10px;
+   padding: 8px;
+}
+
+.top{
+  position: relative;
+  background: #F9F9F9;
+  
+  padding: 2px;
+  height: 65%;
+ 
+   border-radius: 30px;
+
+}
+
+.logo{
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  height: 40px;
+  width: 40px;
+  padding: 10px ;
+  border-radius: 100%;
+  background-color: #0f0f0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ft{
+  height: 35%;
+ 
+  padding: 12px;
+   
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+}
+
+.snd{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fffefe;
+  height: 40px;
+  width: 40px;
+  border-radius: 35%;
+  padding: 10px;
+  color: #000;
+}
+.logos{
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 1px;
+  object-fit: contain;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 100%;
+}
